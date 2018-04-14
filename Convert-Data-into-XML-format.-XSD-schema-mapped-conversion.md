@@ -5,7 +5,7 @@ Rustemsoft XML Converter offers two interchangeable schema methods for XML multi
 
 You should select the first "External XSD schema mapped conversion" method when you got XSD schema file where XML output structure is specified.
 
-To get one of the transformation interface at runtime we have to specify "Interchangeable Schemas for conversion" checkbox. To do that in XML Converter interface go to: **Tools **-> **Options **-> **Common**.
+To get one of the transformation interface at runtime we have to specify "Interchangeable Schemas for conversion" checkbox. To do that in XML Converter interface go to: **Tools -> Options -> Common**.
 
 ![XML with XSD](http://rustemsoft.com/images/XMLSchemaOptions.png)
 
